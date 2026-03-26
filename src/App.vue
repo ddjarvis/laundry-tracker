@@ -4,4 +4,7 @@ import HelloWorld from './components/HelloWorld.vue'
 
 <template>
   <HelloWorld />
+  <el-button>
+  	This is a button.
+  </el-button>
 </template>
